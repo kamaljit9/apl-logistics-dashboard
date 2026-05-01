@@ -1,0 +1,67 @@
+============================================================
+  APL LOGISTICS — DEPLOYMENT GUIDE
+  Late Delivery Risk Intelligence Dashboard
+============================================================
+
+STEP 1 — RUN LOCALLY (TEST FIRST)
+-----------------------------------
+1. Extract the ZIP file
+2. Open terminal / VS Code in the folder
+3. Run:
+     pip install -r requirements.txt
+     streamlit run app.py
+4. Opens at: http://localhost:8501 ✅
+
+
+STEP 2 — CREATE GITHUB REPOSITORY
+-----------------------------------
+1. Go to https://github.com and sign in (create free account if needed)
+2. Click "+" → "New repository"
+3. Name it: apl-logistics-risk
+4. Set to PUBLIC (required for free Streamlit Cloud)
+5. Click "Create repository"
+
+
+STEP 3 — UPLOAD FILES TO GITHUB
+---------------------------------
+Option A — Using GitHub website (easiest):
+  1. Open your new repo on GitHub
+  2. Click "uploading an existing file"
+  3. Drag ALL files from this folder into the browser
+  4. Click "Commit changes"
+
+Option B — Using Git (if installed):
+  cd path/to/this/folder
+  git init
+  git add .
+  git commit -m "Initial commit - APL Logistics Dashboard"
+  git branch -M main
+  git remote add origin https://github.com/YOUR_USERNAME/apl-logistics-risk.git
+  git push -u origin main
+
+
+STEP 4 — DEPLOY ON STREAMLIT CLOUD
+-------------------------------------
+1. Go to: https://share.streamlit.io
+2. Sign in with your GitHub account
+3. Click "New app"
+4. Fill in:
+     Repository:  YOUR_USERNAME/apl-logistics-risk
+     Branch:      main
+     Main file:   app.py
+5. Click "Deploy!" 🚀
+6. Wait ~2-3 minutes for build
+
+YOUR LIVE URL WILL BE:
+  https://YOUR_USERNAME-apl-logistics-risk-app-XXXXX.streamlit.app
+
+
+STEP 5 — SHARE YOUR LIVE LINK
+--------------------------------
+Add this to your CV / LinkedIn / Resume:
+  "Deployed live ML dashboard: https://your-app-url.streamlit.app"
+
+============================================================
+  SUPPORT: If any error occurs, share the error message
+  and it can be resolved quickly.
+============================================================
